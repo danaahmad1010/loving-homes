@@ -1,0 +1,78 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+    background:#c88946;
+    direction:rtl;
+}
+/* صندوق العنوان */
+.facilities-header{
+    width:80%;
+    margin:60px auto;
+    background:#3f557f;
+    text-align:center;
+    padding:50px 20px;
+    border-radius:30px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.4);
+    color:white;
+}
+/* العنوان */
+.facilities-header h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+/* النص تحت العنوان */
+.facilities-header p{
+    font-size:16px;
+    color:#eaeaea;
+}
+/* شبكة الكروت */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+    width:80%;
+    margin:auto;
+}
+/* الكرت */
+.card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 18px rgba(0,0,0,0.25);
+    transition:0.3s;
+    text-align:center;
+}
+/* حركة عند المرور */
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 18px 35px rgba(0,0,0,0.35);
+}
+/* الصور */
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+/* عنوان الكرت */
+.card h3{
+    margin:15px;
+    font-size:20px;
+    color:#222;
+}
+/* النص */
+.card p{
+    padding:0 15px 20px;
+    font-size:14px;
+    color:#444;
+    line-height:1.6;
+}
+.Home{ 
+    position: fixed; 
+    top: 20px; 
+    left: 20px; 
+    font-size: 24px; 
+    text-decoration: none; 
+    padding: 10px; 
+    box-shadow: 0 0 8px #ffffff ; 
+}

@@ -1,0 +1,178 @@
+*{
+    padding: 0; 
+    margin: 0; 
+    box-sizing: border-box; 
+} 
+header{ 
+    background-color: #344772; 
+    width: 100%; 
+    height: 60px; 
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    position: fixed; 
+    border-bottom: 3px solid black; 
+    padding: 10px 100px 10px 40px; 
+} 
+.title{ 
+    direction: rtl; 
+    width: 100%; 
+    height: 40px; 
+    display: flex; 
+    margin: auto; 
+    align-items: center; 
+    justify-content: space-between; 
+    color: white;
+} 
+.logo{ 
+    width: 70px; 
+    height: 50px; 
+    border-radius: 50%; 
+} 
+.logo:hover{ 
+    transform: scale(1.1); 
+} 
+.login{ 
+    text-decoration: none; 
+    color: white; 
+    font-size: 24px; 
+} 
+.login:hover{ 
+    transform: scale(1.3); 
+    color: rgb(255, 255, 255); 
+} 
+/*sidebar Start*/ 
+.sidebar{ 
+    background-color:#344772; 
+    height: 100%; 
+    width: 170px; 
+    top: 60px; 
+    right: 0; 
+    position: fixed; 
+    border-left: 3px solid rgb(255, 255, 255); 
+    background-color: white;
+    margin: auto;
+    display: block;
+    
+} 
+button{ 
+    margin-bottom: 8px; 
+    text-align: center; 
+    font-size: 16px; 
+    font-weight: 700; 
+    width: 140px; 
+    background-color: #D9A066; 
+    color: white; 
+    padding: 8px; 
+    margin-right: 20px; 
+    margin-top: 20px; 
+    margin-left: 20px; 
+    border-radius: 10px; 
+   border: 2px solid black; 
+} 
+button:hover{ 
+    background-color: rgb(42, 85, 163); 
+    border: none; 
+    transform: scale(0.9); 
+} 
+/* Search Bar*/ 
+.search{ 
+    flex-direction: row; 
+} 
+.txt-search{ 
+    width: 110px; 
+    height: 25px; 
+    background-color:#344772; 
+    margin-left: 10px; 
+} 
+.btn-search{ 
+    width: 40px; 
+    font-weight: 700; 
+    background-color: #D9A066; 
+} 
+/*Footer Start*/ 
+footer{ 
+    bottom: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 50px; 
+    position: fixed; 
+    background-color:#344772;
+    padding: 10px; 
+    border: 2px solid black; 
+} 
+.social{ 
+    display: flex; 
+    justify-content: space-between; 
+    justify-items: center; 
+    padding-left: 10px; 
+    padding-right: 10px; 
+} 
+.social a{ 
+    margin-right: 20px; 
+    font-size: 25px; 
+    font-weight:700 ; 
+    color: white; 
+} 
+.social p{ 
+    text-align: right; 
+    font-size: 18px; 
+    margin-left: 0; 
+    color: white;
+} 
+.social a:hover{ 
+    transform: scale(1.4); 
+} 
+/*Footer End*/ 
+/*content Start*/ 
+.main-conect{ 
+    background-color:#C68642; 
+    padding-top: 6rem; 
+    padding-right: 15rem; 
+    margin-top: 20px; 
+    width: 100%; 
+    height: 90vh; 
+} 
+/*Content End*/ 
+.Loving-Homes-section{ 
+    width: auto; 
+    height: 40rem; 
+    direction: rtl; 
+    display: grid; 
+    grid-template-columns: 2fr 1.5fr; 
+    column-gap: 6rem; 
+    background-color: white; 
+    padding: 25px; 
+    border-radius: 15px; 
+    border:2px solid black;  
+    margin: 50px auto; 
+} 
+.Loving-Homes-text{ 
+    font-size: 18px; 
+    color: #333; 
+    line-height: 1.8rem; 
+} 
+.home-image img{ 
+    width: 430px; 
+    height: 430px;
+    border-radius: 50%; 
+    border:2px solid black;  
+} 
+.clock-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+#clock{
+    background: #2f3f63;
+    color: #00aaff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    width: 120px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
